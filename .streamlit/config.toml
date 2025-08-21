@@ -1,0 +1,10 @@
+[theme]
+primaryColor = "#00A9A5"              # Turquoise pour les boutons et accents
+backgroundColor = "#FFFFFF"           # Fond blanc
+secondaryBackgroundColor = "#F4F4F4"  # Fond secondaire gris clair
+textColor = "#333333"                 # Texte principal gris foncé
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#003B5C"           # Bleu foncé pour la barre latérale
+textColor = "#FFFFFF"                  # Texte blanc dans la barre latérale
